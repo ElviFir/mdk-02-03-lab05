@@ -1,0 +1,5 @@
+Проверенная сборка: MicroclimateJournal.exe — Windows x86-64.
+SHA-256: 36868e9d129de4c4566c6cb37b227309dd65f04400d1b1c42bdecbc9afbfda07
+Python 3.12.16; PyInstaller 6.12.0; PyInstaller Hooks Contrib 2026.11.
+PyQt5 5.15.11; Qt в рантайме 5.15.2; PyQt5-sip 12.20.1.
+Исходники соответствующей версии приложения, формы и сценарий сборки находятся в репозитории.
